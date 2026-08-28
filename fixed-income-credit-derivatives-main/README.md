@@ -179,9 +179,10 @@ jupyterlab>=3.5.0
 
 ## Author
 
-**Rabhya Sighat**  
-MSc Risk Management & Financial Engineering — Imperial College London  
-[LinkedIn](https://www.linkedin.com/in/rabhya-sharabjit-sighat/) |
-[GitHub](https://github.com/rabhyasighat)
+**Samuel Raj**  
+*Osmania university- MBA(finance)*
+[GitHub](https://github.com/samuelraj0301)
+
+**looking out for realtime opportunities**
 ```
 
