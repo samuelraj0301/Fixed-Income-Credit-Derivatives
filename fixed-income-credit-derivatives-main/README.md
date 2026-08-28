@@ -134,8 +134,8 @@ fixed-income-credit-derivatives/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/rabhyasighat/fixed-income-credit-derivatives.git
-cd fixed-income-credit-derivatives
+git clone https://github.com/samuelraj0301/Fixed-Income-Credit-Derivatives.git
+cd Fixed-Income-Credit-Derivatives
 ```
 
 ### 2. Install dependencies
